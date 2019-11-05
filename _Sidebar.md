@@ -14,4 +14,4 @@
 * [机器配置](https://github.com/startalkIM/ejabberd/wiki/%E6%9C%BA%E5%99%A8%E9%85%8D%E7%BD%AE)
 
 
-![arch](https://raw.githubusercontent.com/qunarcorp/ejabberd-open/master/image/qq.png)
+![arch](https://raw.githubusercontent.com/startalkIM/ejabberd/master/image/qq.png)
