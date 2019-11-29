@@ -5,7 +5,7 @@ Welcome to the ejabberd-open wiki!
 * [密码生成规则](https://github.com/startalkIM/ejabberd/wiki/%E5%AF%86%E7%A0%81%E7%94%9F%E6%88%90%E8%A7%84%E5%88%99)
 * [ejabberd集群](https://github.com/startalkIM/ejabberd/wiki/ejabberd%E9%9B%86%E7%BE%A4)
 * [hook消息](https://github.com/startalkIM/ejabberd/wiki/hook%E6%B6%88%E6%81%AF)
-* [host修改](https://github.com/startalkIM/ejabberd/wiki/host%E4%BF%AE%E6%94%B9)
+* [变更 host name](https://github.com/startalkIM/ejabberd/wiki/host%E4%BF%AE%E6%94%B9)
 * [在客户端添加修改密码的方案](https://github.com/startalkIM/ejabberd/wiki/%E5%9C%A8%E5%AE%A2%E6%88%B7%E7%AB%AF%E6%B7%BB%E5%8A%A0%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81%E7%9A%84%E6%96%B9%E6%A1%88)
 * [如何升级服务](https://github.com/startalkIM/ejabberd/wiki/%E5%A6%82%E4%BD%95%E5%8D%87%E7%BA%A7%E6%9C%8D%E5%8A%A1)
 * [导航配置](https://github.com/startalkIM/ejabberd/wiki/%E5%AF%BC%E8%88%AA%E9%85%8D%E7%BD%AE)
