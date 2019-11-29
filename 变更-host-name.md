@@ -57,6 +57,10 @@ update host_info set host='自己的值' where host='qtalk.test.org';
 | user_register_mucs | domain, host |host1   ->   host2| update user_register_mucs set domain = 'conference.host2', host = 'host2'; |
 
 
+**注意，user_register_mucs 必须保证 没有跨域使用过，才可以这样，否则只能手动调整**
+
+
+
 #### 然后程序刷
  > * msg_history表里的m_body中的  from  to
  > * muc_room_history表里的packet中的 from to
