@@ -53,7 +53,6 @@ update host_info set host='自己的值' where host='qtalk.test.org';
 | push_info | host |host1   ->   host2 | update push_info set host = 'host2'; |
 | vcard_version | host | host1   ->   host2 | update vcard_version set host = 'host2'; |
 | user_friends | host | host1   ->   host2 | update user_friends set host = 'host2'; |
-| user_friends | userhost |host1   ->   host2| update user_friends set userhost = 'host2'; |
 | user_register_mucs | domain, host |host1   ->   host2| update user_register_mucs set domain = 'conference.host2', host = 'host2'; |
 
 
