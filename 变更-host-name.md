@@ -41,7 +41,8 @@ update host_info set host='自己的值' where host='qtalk.test.org';
 
 | 表名 | 字段名 | 操作 | 对应sql |
 | ------ | ------ | ------ | ------ |
-| client_config_sync | host| host1   ->   host2 | update client_config_sync set host = 'host2'; |
+| client_config_sync | host| host1   ->   host2 | update client_config_sync set host='host2, subkey=REPLACE(subkey, 'host1', 'host2'), configinfo=REPLACE(configinfo, 'host1', 'host2'
+)  where host='host1'; |
 | host_info | host | host1   ->   host2 | update host_info set host = 'host2'; |
 | msg_history | from_host |host1   ->   host2 | update msg_history set from_host = 'host2'; |
 | msg_history | to_host |host1   ->   host2 | update msg_history set to_host = 'host2'; |
