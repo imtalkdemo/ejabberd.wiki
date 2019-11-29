@@ -1,5 +1,8 @@
 如果修改的话，需要修改多个服务的配置：
 
+
+### 修改配置文件
+
 将以下文件中的`qtalk.test.org`替换成自己的值：
 ```
 /startalk/ejabberd/etc/ejabberd.yml
@@ -7,15 +10,16 @@
 /startalk/tomcat/im_http_service/webapps/im_http_service/WEB-INF/classes/app.properties
 ```
 
-修改数据库配置
+### 修改数据库配置
+
 ```
 update host_info set host='自己的值' where host='qtalk.test.org';
 ```
 
-这里是迁数据要做的事儿：
+### 迁数据
 
-```
-*首先请大家务必注意，当前系统并不支持用户迁移domain，迁移domain的代价仍旧是沉重的*
+
+
 
 * 以下方法只能“尽可能”接近迁移结果
 * 不到万不得已请不要变更自己的Domain name。
@@ -52,7 +56,7 @@ update host_info set host='自己的值' where host='qtalk.test.org';
 #### 然后程序刷
  > * msg_history表里的m_body中的  from  to
  > * muc_room_history表里的packet中的 from to
-```
+
 
 
 
